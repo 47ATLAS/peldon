@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="https://i.postimg.cc/VspL5mWt/download.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .spotify-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 60vh;
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 40px auto;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .spotify-icon {
+            font-size: 5rem;
+            color: #1DB954;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        .invite-text {
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .btn-spotify {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #191414;
+            /* Spotify Black/Dark */
+            border: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0px 0px 20px rgba(29, 185, 84, 0.4);
+            cursor: pointer;
+            transition-duration: .3s;
+            overflow: hidden;
+            position: relative;
+            text-decoration: none;
+            /* For the A tag */
+        }
+
+        .svgIcon {
+            width: 25px;
+            /* specific size for icon */
+            transition-duration: .3s;
+        }
+
+        .svgIcon path {
+            fill: #1DB954;
+            /* Spotify Green Icon initially */
+        }
+
+        .btn-spotify:hover {
+            width: 140px;
+            border-radius: 50px;
+            transition-duration: .3s;
+            background-color: #1DB954;
+            /* Green on hover */
+            align-items: center;
+        }
+
+        .btn-spotify:hover .svgIcon {
+            width: 50px;
+            transition-duration: .3s;
+            transform: translateY(60%);
+        }
+
+        /* Change icon color to white on hover */
+        .btn-spotify:hover .svgIcon path {
+            fill: white;
+        }
+
+        .btn-spotify::before {
+            position: absolute;
+            top: -20px;
+            content: "Abrir";
+            color: white;
+            transition-duration: .3s;
+            font-size: 2px;
+            font-weight: 700;
+        }
+
+        .btn-spotify:hover::before {
+            font-size: 16px;
+            opacity: 1;
+            transform: translateY(30px);
+            transition-duration: .3s;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fondo animado con estrellas -->
+    <div id="starfield"></div>
+
+    <div class="container">
+
+        <div class="spotify-container">
+            <i class="fab fa-spotify spotify-icon"></i>
+            <h1 style="color: white; margin-bottom: 10px;">Mi niño hermoso...</h1>
+            <p class="invite-text">¿Te gustaría que hiciéramos una playlist juntitos?</p>
+
+            <a href="https://open.spotify.com/playlist/75psmSfk0bM93LWCp9bCLD?si=67ff702262084036&pt=e95958c5755e901d69b502068009654f"
+                target="_blank" class="btn-spotify">
+                <svg viewBox="0 0 496 512" class="svgIcon">
+                    <path
+                        d="M248 8C111.1 8 0 119.1 0 256s111.1 248 248 248 248-111.1 248-248S384.9 8 248 8zm100.7 364.9c-4.2 0-8.5-1.3-12.4-3.9-61.1-38.5-139.7-47.3-229.6-26.1-13.6 3.2-27.1-5.1-30.3-18.7-3.2-13.6 5.1-27.1 18.7-30.3 100.8-23.7 190.2-14.1 261.2 30.6 11.2 7 14.5 21.9 7.5 33-3.6 5.7-9.5 8.5-15.1 8.5zm19.9-74.3c-5.4 0-10.9-2.1-14.8-6.1-55.3-43.1-138.9-55.8-234.3-26.7-14.5 4.3-29.6-3.8-33.9-18.4-4.3-14.5 3.8-29.6 18.4-33.9 110.4-33.6 209-18.9 275.6 33.1 11.8 9.3 13.9 26.5 4.6 38.3-5.2 6.7-12.5 10.1-19.8 10.1zm21.4-80.1c-65.4-51.5-173.3-57.7-272.9-27.6-15.5 4.7-31.9-4.1-36.6-19.6-4.7-15.5 4.1-31.9 19.6-36.6 114.7-34.7 238.1-27.4 316.5 34.2 13 10.3 15.1 29.5 4.8 42.5-6.1 7.6-13.8 11.4-21.4 11.4z">
+                    </path>
+                </svg>
+            </a>
+        </div>
+
+        <div class="btn-container">
+            <a href="index.html" class="btn btn-gold">
+                <i class="fas fa-arrow-left"></i> Regresar
+            </a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
